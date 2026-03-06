@@ -1,0 +1,891 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Выездная наркология — Круглосуточный вызов врача в Москве</title>
+
+		<link href="./assets/css/build/fancybox.min.css" rel="stylesheet" />
+		<link href="./assets/css/build/swiper.css" rel="stylesheet" />
+		<link href="./assets/css/styles.css" rel="stylesheet" />
+
+		<script src="./assets/js/build/fancybox.min.js" defer></script>
+		<script src="./assets/js/build/swiper-bundle.min.js" defer></script>
+		<script src="./assets/js/build/sourcebuster.min.js" defer></script>
+		<script src="./assets/js/sliders.js" defer></script>
+		<script src="./assets/js/script.js" defer></script>
+	</head>
+
+	<body>
+		<header class="header" id="header">
+			<div class="container">
+				<div class="header__innerr" style="flex-direction: column">
+					<div class="header__inner">
+						<a href="/" class="header__logo">
+							<img src="./assets/images/purpletruck.svg" alt="Логотип" />
+							<p class="header__logo-text">Выездная наркология</p>
+						</a>
+						<div class="header__right">
+							<div class="header__leadmagnit">
+								<div class="header__phone">
+									<img src="./assets/images/purplecalendar.svg" alt="Расписание" />
+									<p>Круглосуточно</p>
+								</div>
+								<div class="vl"></div>
+
+								<div class="header__location">
+									<img src="./assets/images/purplelocation.svg" alt="Местоположение" />
+									Москва, ул. Тверская, 15
+								</div>
+							</div>
+
+							<button class="header__cta-button btn popup-btn" data-path="popup-call">Вызвать врача</button>
+						</div>
+
+						<div class="header_mobile-buttons">
+							<a href="tel:88005353535" class="header__mobile-icon">
+								<img src="./assets/images/purplephone.svg" alt="Меню" />
+							</a>
+
+							<button class="menu__toggle" id="menuToggle">
+								<span></span>
+								<span></span>
+								<span></span>
+							</button>
+						</div>
+					</div>
+					<hr />
+
+					<div class="header__nav-container header__nav--mobile" id="mobileMenu">
+						<nav class="header__nav header__nav-wrapper" id="headerDropdown">
+							<li class="header__nav-item" data-dropdown-trigger="about">
+								<a href="about.html" class="header__nav-link">О нас</a>
+								<div class="header__nav-icon">
+									<svg width="12" height="7" viewBox="0 0 12 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M10.75 5.75L5.75 0.75L0.75 5.75" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+									</svg>
+								</div>
+								<div class="header__dropdown">
+									<div class="header__dropdown-panel" data-dropdown-panel="about">
+										<div class="header__dropdown-simple">
+											<a href="about.html#mission">Миссия</a>
+											<a href="about.html#team">Команда</a>
+											<a href="about.html#licenses">Лицензии</a>
+											<a href="about.html">Вся информация</a>
+										</div>
+									</div>
+								</div>
+							</li>
+							<li class="header__nav-item" data-dropdown-trigger="uslugi">
+								<a href="uslugiouter.html" class="header__nav-link">Услуги</a>
+								<div class="header__nav-icon">
+									<svg width="12" height="7" viewBox="0 0 12 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M10.75 5.75L5.75 0.75L0.75 5.75" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+									</svg>
+								</div>
+								<div class="header__dropdown">
+									<div class="header__dropdown-panel" data-dropdown-panel="uslugi">
+										<div class="header__dropdown-inner">
+											<div class="header__dropdown-left">
+												<div class="header__dropdown-cat header__dropdown-cat--active" data-dropdown-cat="alkogolizm">
+													<a href="uslugiouter.html">Алкоголизм</a>
+													<span class="header__dropdown-cat-arrow">
+														<svg width="12" height="12" viewBox="0 0 8 12" fill="none"><path d="M1 1L6 6L1 11" stroke="currentColor" stroke-width="2" /></svg>
+													</span>
+												</div>
+												<div class="header__dropdown-cat" data-dropdown-cat="kodirovanie">
+													<a href="uslugiouter.html">Кодирование</a>
+													<span class="header__dropdown-cat-arrow">
+														<svg width="12" height="12" viewBox="0 0 8 12" fill="none"><path d="M1 1L6 6L1 11" stroke="currentColor" stroke-width="2" /></svg>
+													</span>
+												</div>
+												<div class="header__dropdown-cat" data-dropdown-cat="narkomaniya">
+													<a href="uslugiouter.html">Наркомания</a>
+													<span class="header__dropdown-cat-arrow">
+														<svg width="12" height="12" viewBox="0 0 8 12" fill="none"><path d="M1 1L6 6L1 11" stroke="currentColor" stroke-width="2" /></svg>
+													</span>
+												</div>
+												<div class="header__dropdown-cat" data-dropdown-cat="nadomu">
+													<a href="uslugiouter.html">На дому</a>
+													<span class="header__dropdown-cat-arrow">
+														<svg width="12" height="12" viewBox="0 0 8 12" fill="none"><path d="M1 1L6 6L1 11" stroke="currentColor" stroke-width="2" /></svg>
+													</span>
+												</div>
+											</div>
+											<div class="header__dropdown-right">
+												<div class="header__dropdown-services" data-dropdown-services="alkogolizm">
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Вывод из запоя</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Длинный текст в две строки</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Вывод из запоя</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Вывод из запоя</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Вывод из запоя</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Вывод из запоя</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Вывод из запоя</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Длинный текст в две строки</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Вывод из запоя</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Вывод из запоя</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Вывод из запоя</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Вывод из запоя</span></a
+													>
+												</div>
+												<div class="header__dropdown-services" data-dropdown-services="kodirovanie">
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 8 000 ₽</span><span class="header__dropdown-card-name">Медикаментозное кодирование</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 10 000 ₽</span><span class="header__dropdown-card-name">Гипноз</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 7 000 ₽</span><span class="header__dropdown-card-name">Эспераль</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 9 000 ₽</span><span class="header__dropdown-card-name">Двойной блок</span></a
+													>
+												</div>
+												<div class="header__dropdown-services" data-dropdown-services="narkomaniya">
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 12 000 ₽</span><span class="header__dropdown-card-name">Детоксикация</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 15 000 ₽</span><span class="header__dropdown-card-name">Снятие ломки</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 18 000 ₽</span><span class="header__dropdown-card-name">УБОД</span></a
+													>
+												</div>
+												<div class="header__dropdown-services" data-dropdown-services="nadomu">
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Вызов врача на дом</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 8 000 ₽</span><span class="header__dropdown-card-name">Капельница на дому</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 7 000 ₽</span><span class="header__dropdown-card-name">Консультация на дому</span></a
+													>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</li>
+							<li class="header__nav-item"><a href="prices.html" class="header__nav-link">Цены</a></li>
+							<li class="header__nav-item"><a href="vrachiouter.html" class="header__nav-link">Врачи</a></li>
+							<li class="header__nav-item"><a href="rev.html" class="header__nav-link">Отзывы</a></li>
+							<li class="header__nav-item"><a href="faq.html" class="header__nav-link">Вопросы</a></li>
+						</nav>
+						<a href="tel:+74951234567" class="header__phone-desktop">
+							<img src="./assets/images/phone.svg" alt="Телефон" />
+							+7 (495) 123-45-67
+						</a>
+						<div class="header-mobile">
+							<button class="header__button-mob btn popup-btn" data-path="popup-change">Бесплатная консультация</button>
+							<div class="header__phone-mobile">
+								<p>Связаться с нами прям сейчас:</p>
+								<a href="tel:+74951234567">+7 (495) 123-45-67</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<main>
+			<section class="service-hero section-offset">
+				<div class="container">
+					<ul class="service-hero__breadcrumbs breadcrumbs">
+						<li><a href="/">Главная</a></li>
+						<li>Услуги</li>
+					</ul>
+					<div class="service-hero__inner">
+						<div class="service-hero__content">
+							<div class="service-hero__text">
+								<h1 class="service-hero__title title-h1">Вывод из запоя</h1>
+								<div class="service-hero__desc">
+									Выездная наркология – это современный центр лечения алкогольной зависимости, где мы подбираем максимально эффективный метод кодирования для каждого пациента.
+								</div>
+								<div class="service-hero__features">
+									<span class="service-hero__feature">Приедем за 37 мин</span>
+									<span class="service-hero__feature">Полная анонимность</span>
+									<span class="service-hero__feature">Гарантия качества</span>
+								</div>
+							</div>
+							<div class="service-hero__cta-row">
+								<button class="service-hero__cta-btn popup-btn" data-path="popup-call">Вызвать врача</button>
+								<p class="service-hero__price">Стоимость от: <span>6 900 ₽</span></p>
+							</div>
+						</div>
+						<div class="service-hero__image">
+							<img src="./assets/images/emergency.png" alt="Врач скорой помощи" />
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="uslugi-layout section-offset">
+				<div class="container">
+					<div class="section-grid">
+						<aside class="filter-sidebar">
+							<div class="service-toc navigation">
+								<p class="service-toc__title">Содержание</p>
+								<ul class="service-toc__list navigation__list"></ul>
+								<button class="service-toc__hide btn-more">Показать еще</button>
+							</div>
+						</aside>
+
+						<div class="uslugi-main">
+							<section class="text-block section-offset">
+								<h2>Выведение из запоя: полное руководство по пониманию, рискам, стадиям и методам помощи</h2>
+								<p>
+									<a href="#">Алкогольная зависимость</a> — хроническое заболевание, которое затрагивает не только физическое здоровье, но и психику, семью и социальную жизнь
+									человека. Одним из самых опасных проявлений алкоголизма является запой — длительное непрерывное употребление спиртного, из которого человек не может выйти
+									самостоятельно без риска для жизни.
+								</p>
+								<p>
+									В этом материале мы подробно расскажем, что такое запой, чем он опасен, как правильно от него выходить и когда необходимо срочно обратиться за медицинской помощью.
+								</p>
+
+								<picture>
+									<img src="./assets/images/drinker.png" alt="Ситуация при алкогольной интоксикации" />
+								</picture>
+
+								<h4>Что такое запой?</h4>
+								<p>
+									Запой — это состояние, при котором человек употребляет алкоголь непрерывно в течение нескольких дней или недель, не выходя из состояния опьянения. Каждая новая доза
+									принимается для облегчения абстинентного синдрома (похмелья), что формирует замкнутый круг: прекращение приёма алкоголя вызывает мучительные симптомы, а повторное
+									употребление лишь откладывает их и усугубляет зависимость.
+								</p>
+							</section>
+
+							<section class="variants-options section-offset">
+								<p class="variants-options__title title-h2">Пакеты услуг</p>
+
+								<div class="variants-options__cards swiper">
+									<div class="swiper-wrapper">
+										<div class="variants-card change-item swiper-slide">
+											<div class="variants-card__top">
+												<div class="variants-card__price">от 13 000 ₽</div>
+												<p class="variants-card__title change-item__title">Стандарт</p>
+											</div>
+
+											<div class="variants-card__list">
+												<ul>
+													<li class="variants-card__list-item">Анонимность</li>
+													<li class="variants-card__list-item">Комфортные условия</li>
+													<li class="variants-card__list-item">Экономия времени</li>
+													<li class="variants-card__list-item">Минимум стресса</li>
+												</ul>
+											</div>
+											<button class="variants-card__button popup-btn change-item__btn" data-path="popup-change">Подробнее</button>
+										</div>
+
+										<div class="variants-card variants-card--recomend change-item swiper-slide">
+											<div class="variants-card__top">
+												<div class="variants-card__price">
+													от 9 500 ₽
+													<span class="variants-card__recommended">Рекомендуем</span>
+												</div>
+												<p class="variants-card__title change-item__title">Интенсив</p>
+											</div>
+											<div class="variants-card__list">
+												<ul>
+													<li class="variants-card__list-item">24/7 наблюдение врачей</li>
+													<li class="variants-card__list-item">Комплексное лечение</li>
+													<li class="variants-card__list-item">Современное оборудование</li>
+													<li class="variants-card__list-item">Изоляция от триггеров</li>
+												</ul>
+											</div>
+											<button class="variants-card__button popup-btn change-item__btn" data-path="popup-change">Подробнее</button>
+										</div>
+
+										<div class="variants-card change-item swiper-slide">
+											<div class="variants-card__top">
+												<div class="variants-card__price">от 15 000 ₽</div>
+												<p class="variants-card__title change-item__title">Стационар 3 дня</p>
+											</div>
+											<div class="variants-card__list">
+												<ul>
+													<li class="variants-card__list-item">Полная изоляция</li>
+													<li class="variants-card__list-item">Групповая терапия</li>
+													<li class="variants-card__list-item">Восстановление психики</li>
+													<li class="variants-card__list-item">Подготовка к жизни</li>
+												</ul>
+											</div>
+											<button class="variants-card__button popup-btn change-item__btn" data-path="popup-change">Подробнее</button>
+										</div>
+									</div>
+								</div>
+
+								<div class="slider__mobile">
+									<div class="swiper-pagination variants__pagination swiper-pagination-fraction swiper-pagination-horizontal">
+										{ <span class="swiper-pagination-current">1</span> / <span class="swiper-pagination-total">4</span> }
+									</div>
+
+									<button class="swiper-button-next treatment__nav variants__arrow-next arrow-next" type="button">
+										<picture class="next-button__icon">
+											<source media="(max-width: 767px)" srcset="./assets/images/arrow-long.svg" />
+											<img src="./assets/images/arrow.svg" alt="Вперед" class="next_arrow" />
+										</picture>
+									</button>
+								</div>
+							</section>
+
+							<section class="text-block section-offset">
+								<h3>Причины и факторы риска развития запоя</h3>
+								<p>Развитие запоя — результат сложного взаимодействия биологических, психологических и социальных факторов.</p>
+								<ol>
+									<li>
+										Биологические факторы: Генетическая предрасположенность, нарушения в работе нейромедиаторных систем (дофамин, ГАМК, серотонин), хронические заболевания печени,
+										поджелудочной железы, ЦНС.
+									</li>
+									<li>Психологические факторы: Депрессия, тревожные расстройства, ПТСР, низкая стрессоустойчивость, импульсивность, попытка «заглушить» внутренние конфликты.</li>
+									<li>Социальные факторы: Социальная изоляция, кризисные жизненные ситуации (развод, утрата, безработица), влияние окружения, доступность алкоголя.</li>
+									<li>Стадия алкоголизма: Запой чаще возникает на второй и третьей стадиях алкоголизма, когда уже сформирована физическая зависимость от этанола.</li>
+								</ol>
+
+								<h3>Стадии запоя</h3>
+								<p>Выделяют три основные фазы запоя:</p>
+								<ul>
+									<li>
+										Начальная фаза (первые 1–2 дня): Повышенное настроение, эйфория, сничение критического мышления. Человек ещё может остановиться, но не делает этого из-за
+										желания «продолжить праздник» или избегания негативных эмоций.
+									</li>
+									<li>
+										Развёрнутая фаза (3–7 дней и более): Алкоголь употребляется не для удовольствия, а для снятия абстинентного синдрома. Появляются: тремор, потливость, тошнота,
+										рвота, тревога, бессонница, аритмия. Может наблюдаться спутанность сознания, агрессия, галлюцинации.
+									</li>
+									<li>
+										Терминальная фаза (более 7–10 дней): Резкое истощение организма, острая алкогольная интоксикация на фоне обезвоживания и истощения. Высокий риск развития
+										алкогольного делирия («белой горячки»), эпилептических припадков, отёка мозга, печеночной или почечной недостаточности. Возможен летальный исход без медицинской
+										помощи.
+									</li>
+								</ul>
+							</section>
+
+							<section class="prices-card section-offset">
+								<p class="prices-card__title title-h2">Этапы вывода из запоя на дому</p>
+
+								<div class="prices-card__steps">
+									<div class="prices-card__step">
+										<div class="prices-card__content">
+											<p class="prices-card__step-title">Вызов и осмотр</p>
+											<p class="prices-card__step-description">Оператор уточняет состояние, адрес и время. Врач приезжает с оборудованием и препаратами.</p>
+										</div>
+									</div>
+
+									<div class="prices-card__step">
+										<div class="prices-card__content">
+											<p class="prices-card__step-title">Диагностика</p>
+											<p class="prices-card__step-description">Измерение давления, пульса, сатурации. Оценка неврологического статуса.</p>
+										</div>
+									</div>
+
+									<div class="prices-card__step">
+										<div class="prices-card__content">
+											<p class="prices-card__step-title">Детокс-терапия</p>
+											<p class="prices-card__step-description">Капельница 60-90 мин: восстановление водно-солевого баланса, снятие тревоги и тошноты.</p>
+										</div>
+									</div>
+
+									<div class="prices-card__step">
+										<div class="prices-card__content">
+											<p class="prices-card__step-title">Рекомендации</p>
+											<p class="prices-card__step-description">Препараты на 24-72 часа, план поведения, консультация по дальнейшему лечению.</p>
+										</div>
+									</div>
+								</div>
+							</section>
+
+							<section class="text-block section-offset">
+								<h3>Абстинентный синдром («похмелье запоя»)</h3>
+								<p>При прекращении употребления алкоголя в запое развивается синдром отмены — это ключевая причина, по которой человек «не может остановиться».</p>
+								<ul>
+									<li>Резкая тревога, паника, раздражительность.</li>
+									<li>Тремор рук, век, языка.</li>
+									<li>Повышенное артериальное давление, тахикардия.</li>
+									<li>Тошнота, рвота, диарея.</li>
+									<li>Бессонница, кошмары.</li>
+									<li>Галлюцинации (зрительные, слуховые) — при тяжёлой форме.</li>
+									<li>Судороги (алкогольная эпилепсия).</li>
+									<li>Дезориентация, бред, галлюциноз — при делирии.</li>
+								</ul>
+
+								<div class="block">
+									<p>Абстинентный синдром — это не «похмелье», а медицинское экстренное состояние, особенно при длительном запое.</p>
+								</div>
+
+								<p>При прекращении употребления алкоголя в запое развивается синдром отмены — это ключевая причина, по которой человек «не может остановиться».</p>
+
+								<table>
+									<thead>
+										<tr>
+											<th>Метод</th>
+											<th>Принцип действия</th>
+											<th>Срок</th>
+											<th>Эффективность</th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr>
+											<td>Дисульфирам</td>
+											<td>Токсическая реакция на алкоголь</td>
+											<td>1-3 года</td>
+											<td>80-85%</td>
+										</tr>
+										<tr>
+											<td>Налтрексон</td>
+											<td>Блокировка «удовольствия» от алкоголя</td>
+											<td>6-12 месяцев</td>
+											<td>70-75%</td>
+										</tr>
+										<tr>
+											<td>Довженко</td>
+											<td>Психоустановка на трезвость</td>
+											<td>3-5 лет</td>
+											<td>60-70%</td>
+										</tr>
+										<tr>
+											<td>Двойной блок</td>
+											<td>Медикамент + гипноз</td>
+											<td>1-3 года</td>
+											<td>85-90%</td>
+										</tr>
+									</tbody>
+								</table>
+							</section>
+
+							<section class="results section-offset">
+								<p class="results__title title-h2">Наши результаты</p>
+								<div class="results-cards">
+									<div class="results-card">
+										<p class="results-card__value">37 мин</p>
+										<p class="results-card__label">Среднее время прибытия</p>
+									</div>
+									<div class="results-card">
+										<p class="results-card__value">96%</p>
+										<p class="results-card__label">Успешных выводов</p>
+									</div>
+									<div class="results-card">
+										<p class="results-card__value">2 800+</p>
+										<p class="results-card__label">Пациентов в 2024 г.</p>
+									</div>
+									<div class="results-card">
+										<p class="results-card__value">24/7</p>
+										<p class="results-card__label">Круглосуточная помощь</p>
+									</div>
+								</div>
+							</section>
+
+							<section class="text-block">
+								<h3>Когда срочно вызывать врача?</h3>
+								<p>При прекращении употребления алкоголя в запое развивается синдром отмены — это ключевая причина, по которой человек «не может остановиться».</p>
+								<ul>
+									<li>Резкая тревога, паника, раздражительность.</li>
+									<li>Тремор рук, век, языка.</li>
+									<li>Повышенное артериальное давление, тахикардия.</li>
+									<li>Тошнота, рвота, диарея.</li>
+									<li>Бессонница, кошмары.</li>
+									<li>Галлюцинации (зрительные, слуховые) — при тяжёлой форме.</li>
+									<li>Судороги (алкогольная эпилепсия).</li>
+									<li>Дезориентация, бред, галлюциноз — при делирии.</li>
+								</ul>
+
+								<blockquote class="blockquote">
+									<p>
+										Главное — вовремя признать проблему и обратиться за профессиональной помощи. Алкоголизм излечим, но только при условии комплексного подхода и искреннего желания
+										пациента изменить свою жизнь.
+									</p>
+									<div class="blockquote__author">
+										<picture class="blockquote__author-photo">
+											<!-- <source srcset='./assets/images/doctors/doc-3.webp' type='image/webp'> -->
+											<img src="./assets/images/doctors/doc-3.jpg" decoding="async" loading="lazy" alt="" />
+										</picture>
+										<div class="blockquote__author-text">
+											<p class="blockquote__author-name">Дмитрий Иванов</p>
+											<p class="blockquote__author-post">Врач-нарколог, стаж 16 лет</p>
+										</div>
+									</div>
+								</blockquote>
+
+								<p>
+									<strong>Важно:</strong> Если вы или ваш близкий находитесь в запое — не откладывайте. Позвоните в службу скорой помощи или в специализированный наркологический
+									центр. Каждый час задержки повышает риск необратимых последствий.
+								</p>
+							</section>
+
+							<div class="literatura-block">
+								<p class="literatura-block__title">Используемая литература</p>
+								<ol class="service-article__literatura-list">
+									<li>Морозов Г.В., Рожнов В.Е. «Алкоголизм. Руководство для врачей»</li>
+									<li>Успенский А.Е. Биохимические маркеры употребления алкоголя // Клин. мед. — 1986.</li>
+									<li>Ашмарин И.П., Стукалов П.В. «Нейрохимия». — М.: Медицина, 1996.</li>
+									<li>Алкогольная зависимость: диагностика и лечение / Под ред. акад. РАМН В.Д. Менделевича.</li>
+									<li>Клинические рекомендации Минздрава РФ по лечению зависимостей (2023 г.)</li>
+								</ol>
+							</div>
+
+							<div class="service-article__author-cards">
+								<div class="service-article__author-card">
+									<div class="service-article__author-card-header">
+										<span class="service-article__author-card-title">Автор статьи:</span>
+										<a href="#" class="service-article__author-card-more">Подробнее</a>
+									</div>
+									<div class="service-article__author-card-body">
+										<img src="./assets/images/vrach4.png" alt="Дмитрий Иванов" />
+										<div>
+											<p class="service-article__author-card-name">Дмитрий Иванов</p>
+											<div class="service-article__author-card-subtitle">Врач-нарколог | стаж 16 лет</div>
+										</div>
+									</div>
+								</div>
+								<div class="service-article__author-card">
+									<div class="service-article__author-card-header">
+										<span class="service-article__author-card-title">Статью проверил:</span>
+										<a href="#" class="service-article__author-card-more">Подробнее</a>
+									</div>
+									<div class="service-article__author-card-body">
+										<img src="./assets/images/vrach4.png" alt="Александра Коновалова" />
+										<div>
+											<p class="service-article__author-card-name">Александра Коновалова</p>
+											<div class="service-article__author-card-subtitle">Главный врач, к.м.н.</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="licenses-block section-padding">
+				<div class="container">
+					<div class="licenses-block__header">
+						<a href="#" class="licenses-block__link">Все лицензии <img src="./assets/images/bow-arrow.svg" alt="стрелка" /></a>
+						<div class="licenses-block__title-block">
+							<p class="licenses-block__title title-h2">Лицензии и документы</p>
+							<div class="licenses-block__subtitle">
+								<p>Клиника «Выездная Наркология» осуществляет медицинскую деятельность на основании государственной лицензии, выданной Департаментом здравоохранения города Москвы.</p>
+								<p>Все препараты сертифицированы, оборудование проходит регулярную поверку, врачи имеют действующие сертификаты специалистов.</p>
+								<ul>
+									<li>Государственная лицензия на медицинскую деятельность</li>
+									<li>Сертификаты всех специалистов</li>
+									<li>Разрешение на использование методик кодирования</li>
+									<li>Документы на закупку и хранение лекарств</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+
+					<div class="licenses-slider">
+						<div class="licenses-slider__container swiper" id="sliderContainer">
+							<div class="swiper-wrapper">
+								<div class="license-card swiper-slide">
+									<a href="./assets/images/license.jpg" class="license-card__image" data-fancybox="license">
+										<picture class="license-card__picture">
+											<!-- <source srcset='./assets/images/license.webp' type='image/webp'> -->
+											<img src="./assets/images/license.jpg" decoding="async" loading="lazy" alt="Лицензия" />
+										</picture>
+									</a>
+									<div class="license-card__content">
+										<p class="license-card__title">Название лицензии</p>
+										<div class="license-card__icon">
+											<svg width="17" height="18" viewBox="0 0 17 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+												<circle cx="7.41667" cy="7.41667" r="6.66667" stroke="#6C5DCE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+												<path d="M12 12.3818L16.1667 16.5485" stroke="#6C5DCE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+											</svg>
+										</div>
+									</div>
+								</div>
+
+								<div class="license-card swiper-slide">
+									<a href="./assets/images/license.jpg" class="license-card__image" data-fancybox="license">
+										<picture class="license-card__picture">
+											<!-- <source srcset='./assets/images/license.webp' type='image/webp'> -->
+											<img src="./assets/images/license.jpg" decoding="async" loading="lazy" alt="Лицензия" />
+										</picture>
+									</a>
+									<div class="license-card__content">
+										<p class="license-card__title">Название лицензии в две строчки</p>
+										<div class="license-card__icon">
+											<svg width="17" height="18" viewBox="0 0 17 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+												<circle cx="7.41667" cy="7.41667" r="6.66667" stroke="#6C5DCE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+												<path d="M12 12.3818L16.1667 16.5485" stroke="#6C5DCE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+											</svg>
+										</div>
+									</div>
+								</div>
+
+								<div class="license-card swiper-slide">
+									<a href="./assets/images/license.jpg" class="license-card__image" data-fancybox="license">
+										<picture class="license-card__picture">
+											<!-- <source srcset='./assets/images/license.webp' type='image/webp'> -->
+											<img src="./assets/images/license.jpg" decoding="async" loading="lazy" alt="Лицензия" />
+										</picture>
+									</a>
+									<div class="license-card__content">
+										<p class="license-card__title">Большое название лицензии в три строчки</p>
+										<div class="license-card__icon">
+											<svg width="17" height="18" viewBox="0 0 17 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+												<circle cx="7.41667" cy="7.41667" r="6.66667" stroke="#6C5DCE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+												<path d="M12 12.3818L16.1667 16.5485" stroke="#6C5DCE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+											</svg>
+										</div>
+									</div>
+								</div>
+
+								<div class="license-card swiper-slide">
+									<a href="./assets/images/license.jpg" class="license-card__image" data-fancybox="license">
+										<picture class="license-card__picture">
+											<!-- <source srcset='./assets/images/license.webp' type='image/webp'> -->
+											<img src="./assets/images/license.jpg" decoding="async" loading="lazy" alt="Лицензия" />
+										</picture>
+									</a>
+									<div class="license-card__content">
+										<p class="license-card__title">Название лицензии</p>
+										<div class="license-card__icon">
+											<svg width="17" height="18" viewBox="0 0 17 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+												<circle cx="7.41667" cy="7.41667" r="6.66667" stroke="#6C5DCE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+												<path d="M12 12.3818L16.1667 16.5485" stroke="#6C5DCE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+											</svg>
+										</div>
+									</div>
+								</div>
+
+								<div class="license-card swiper-slide">
+									<a href="./assets/images/license.jpg" class="license-card__image" data-fancybox="license">
+										<picture class="license-card__picture">
+											<!-- <source srcset='./assets/images/license.webp' type='image/webp'> -->
+											<img src="./assets/images/license.jpg" decoding="async" loading="lazy" alt="Лицензия" />
+										</picture>
+									</a>
+									<div class="license-card__content">
+										<p class="license-card__title">Название лицензии</p>
+										<div class="license-card__icon">
+											<svg width="17" height="18" viewBox="0 0 17 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+												<circle cx="7.41667" cy="7.41667" r="6.66667" stroke="#6C5DCE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+												<path d="M12 12.3818L16.1667 16.5485" stroke="#6C5DCE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+											</svg>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="slider__mobile_show doctors__slider-btns">
+						<div class="licenses__pagination pagination"></div>
+
+						<button class="licenses__nav licenses__nav-prev swiper-button-prev" type="button">
+							<img src="./assets/images/arrow.svg" alt="Назад" />
+						</button>
+						<button class="licenses__nav licenses__nav-next swiper-button-next arrow-next" type="button">
+							<picture class="next-button__icon">
+								<source media="(max-width: 767px)" style="transform: rotate(180deg)" srcset="./assets/images/arrow-long.svg" />
+								<img src="./assets/images/arrow.svg" alt="Вперед" class="next_arrow" />
+							</picture>
+						</button>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer class="footer">
+			<div class="container">
+				<div class="footer__inner">
+					<div class="footer__top">
+						<a href="/" class="footer__logo">
+							<img src="./assets/images/whitetruck.svg" alt="Логотип" />
+							<span class="footer__logo-text">Выездная наркология</span>
+						</a>
+
+						<div class="footer__search">
+							<input type="text" placeholder="Поиск" />
+							<button type="submit">
+								<img src="./assets/images/search.svg" style="filter: brightness(0) invert(1)" alt="Поиск" />
+							</button>
+						</div>
+					</div>
+
+					<div class="footer__info">
+						<div class="footer__column">
+							<div class="footer__section">
+								<p class="footer__section-text">Круглосуточная служба вызова нарколога на дом в Москве. Профессиональная помощь при алкогольной и наркотической зависимости.</p>
+							</div>
+						</div>
+						<div class="footer__column">
+							<div class="footer__section">
+								<p class="footer__section-title">Услуги</p>
+								<ul class="footer__section-list">
+									<li><a href="#">Вывод из запоя</a></li>
+									<li><a href="#">Кодирование от алкоголизма</a></li>
+									<li><a href="#">Детоксикация</a></li>
+									<li><a href="#">Психологическая помощь</a></li>
+								</ul>
+							</div>
+						</div>
+						<div class="footer__column">
+							<div class="footer__section">
+								<p class="footer__section-title">Пациентам</p>
+								<ul class="footer__section-list">
+									<li><a href="#">Цены</a></li>
+									<li><a href="#">Наши врачи</a></li>
+									<li><a href="#">Отзывы</a></li>
+									<li><a href="#">Частые вопросы</a></li>
+									<li><a href="#">Лицензии и документы</a></li>
+								</ul>
+							</div>
+						</div>
+						<div class="footer__column">
+							<div class="footer__section">
+								<p class="footer__section-title">Контакты</p>
+								<ul class="footer__contacts-list">
+									<li>
+										<img src="./assets/images/phone.svg" alt="Телефон" />
+										<a href="tel:+74951234567" class="footer__contacts-phone">+7 (495) 123-45-67</a>
+									</li>
+									<li>
+										<img src="./assets/images/calendar.svg" alt="Режим работы" />
+										<span>Круглосуточно 24/7</span>
+									</li>
+									<li>
+										<img src="./assets/images/location.svg" alt="Адрес" />
+										<span>Москва, ул. Тверская, 15</span>
+									</li>
+									<li>
+										<img src="./assets/images/email.svg" alt="Email" />
+										<a href="mailto:info@vyezd-narkolog.ru">info@vyezd-narkolog.ru</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="footer__copyright">
+					<p>© 2025 Выездная Наркология. Все права защищены. Лицензия № ЛО-77-01-012345</p>
+					<div class="footer__copyright-links">
+						<a href="#">Политика конфиденциальности</a>
+						<span>|</span>
+						<a href="#">Пользовательское соглашение</a>
+						<span>|</span>
+						<a href="#">Карта сайта</a>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<div class="popup" data-target="popup-change">
+			<div class="popup__body">
+				<div class="popup__content">
+					<form class="form">
+						<picture class="close-popup">
+							<source srcset="./assets/images/icons/cross-white.svg" type="image/svg+xml" />
+							<img src="./assets/images/icons/cross-white.svg" alt="close_popup" />
+						</picture>
+
+						<p class="hero-quick-call__title original-title">Быстрый вызов врача</p>
+						<input name="catalogue" type="hidden" value="" />
+						<input name="BitrixID" type="hidden" value="" />
+						<input name="city" type="hidden" value="" />
+						<input name="type" type="hidden" value="request" />
+						<input name="cc" type="hidden" value="2" />
+						<input name="sub" type="hidden" value="8" />
+						<input name="mes" type="hidden" value="22" />
+						<input name="urlMessage" type="hidden" value="" />
+						<input name="title_url_message" type="hidden" value="" />
+
+						<input name="params[name][]" type="text" class="hero-quick-call__input hero-quick-call__input--name" placeholder="Ваше имя" required />
+						<input name="params[phone][]" type="tel" class="hero-quick-call__input hero-quick-call__field--phone" placeholder="Ваш номер телефона" required />
+						<textarea class="hero-quick-call__input hero-quick-call__field--situation" rows="3" placeholder="Опишите ситуацию"></textarea>
+						<button type="submit" class="hero-quick-call__button">
+							<img src="./assets/images/alarm.svg" alt="мигалка" />
+							Вызвать врача
+						</button>
+						<div class="hero-quick-call__checkbox">
+							<input type="checkbox" required checked />
+							<label for=""
+								>Нажимая кнопку, вы соглашаетесь с <a href="#" rel="nofollow">политикой конфиденциальности</a> и <a href="#" rel="nofollow">пользовательским соглашением</a></label
+							>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+
+		<div class="popup" data-target="popup-call">
+			<div class="popup__body">
+				<div class="popup__content">
+					<form class="form">
+						<picture class="close-popup">
+							<source srcset="./assets/images/icons/cross-white.svg" type="image/svg+xml" />
+							<img src="./assets/images/icons/cross-white.svg" alt="close_popup" />
+						</picture>
+
+						<p class="hero-quick-call__title">Быстрый вызов врача</p>
+						<input name="catalogue" type="hidden" value="" />
+						<input name="BitrixID" type="hidden" value="" />
+						<input name="city" type="hidden" value="" />
+						<input name="type" type="hidden" value="request" />
+						<input name="cc" type="hidden" value="2" />
+						<input name="sub" type="hidden" value="8" />
+						<input name="mes" type="hidden" value="22" />
+						<input name="urlMessage" type="hidden" value="" />
+						<input name="title_url_message" type="hidden" value="" />
+
+						<input name="params[name][]" type="text" class="hero-quick-call__input hero-quick-call__input--name" placeholder="Ваше имя" required />
+						<input name="params[phone][]" type="tel" class="hero-quick-call__input hero-quick-call__field--phone" placeholder="Ваш номер телефона" required />
+						<textarea class="hero-quick-call__input hero-quick-call__field--situation" rows="3" placeholder="Опишите ситуацию"></textarea>
+						<button type="submit" class="hero-quick-call__button">
+							<img src="./assets/images/alarm.svg" alt="мигалка" />
+							Вызвать врача
+						</button>
+						<div class="hero-quick-call__checkbox">
+							<input type="checkbox" required checked />
+							<label for=""
+								>Нажимая кнопку, вы соглашаетесь с <a href="#" rel="nofollow">политикой конфиденциальности</a> и <a href="#" rel="nofollow">пользовательским соглашением</a></label
+							>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+
+		<div class="popup" data-modal-ok="result_wrapper" data-modal-err="result_wrapper" data-modal-open="open active">
+			<div class="popup__body">
+				<div class="popup__content">
+					<picture class="close-popup">
+						<source srcset="./assets/images/icons/cross-white.svg" type="image/svg+xml" />
+						<img src="./assets/images/icons/cross-white.svg" alt="close_popup" />
+					</picture>
+					<div class="result_wrapper">
+						<h3>Ваша заявка принята</h3>
+						<p>Спасибо за заявку</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</body>
+</html>

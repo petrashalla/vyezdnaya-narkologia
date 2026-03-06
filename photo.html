@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Выездная наркология — Круглосуточный вызов врача в Москве</title>
+
+		<link href="./assets/css/build/fancybox.min.css" rel="stylesheet" />
+		<link href="./assets/css/build/swiper.css" rel="stylesheet" />
+		<link href="./assets/css/styles.css" rel="stylesheet" />
+
+		<script src="./assets/js/build/fancybox.min.js" defer></script>
+		<script src="./assets/js/build/swiper-bundle.min.js" defer></script>
+		<script src="./assets/js/build/sourcebuster.min.js" defer></script>
+		<script src="./assets/js/sliders.js" defer></script>
+		<script src="./assets/js/script.js" defer></script>
+	</head>
+
+	<body>
+		<header class="header" id="header">
+			<div class="container">
+				<div class="header__innerr" style="flex-direction: column">
+					<div class="header__inner">
+						<a href="/" class="header__logo">
+							<img src="./assets/images/purpletruck.svg" alt="Логотип" />
+							<p class="header__logo-text">Выездная наркология</p>
+						</a>
+						<div class="header__right">
+							<div class="header__leadmagnit">
+								<div class="header__phone">
+									<img src="./assets/images/purplecalendar.svg" alt="Расписание" />
+									<p>Круглосуточно</p>
+								</div>
+								<div class="vl"></div>
+
+								<div class="header__location">
+									<img src="./assets/images/purplelocation.svg" alt="Местоположение" />
+									Москва, ул. Тверская, 15
+								</div>
+							</div>
+
+							<button class="header__cta-button btn popup-btn" data-path="popup-call">Вызвать врача</button>
+						</div>
+
+						<div class="header_mobile-buttons">
+							<a href="tel:88005353535" class="header__mobile-icon">
+								<img src="./assets/images/purplephone.svg" alt="Меню" />
+							</a>
+
+							<button class="menu__toggle" id="menuToggle">
+								<span></span>
+								<span></span>
+								<span></span>
+							</button>
+						</div>
+					</div>
+					<hr />
+
+					<div class="header__nav-container header__nav--mobile" id="mobileMenu">
+						<nav class="header__nav header__nav-wrapper" id="headerDropdown">
+							<li class="header__nav-item" data-dropdown-trigger="about">
+								<a href="about.html" class="header__nav-link">О нас</a>
+								<div class="header__nav-icon">
+									<svg width="12" height="7" viewBox="0 0 12 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M10.75 5.75L5.75 0.75L0.75 5.75" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+									</svg>
+								</div>
+								<div class="header__dropdown">
+									<div class="header__dropdown-panel" data-dropdown-panel="about">
+										<div class="header__dropdown-simple">
+											<a href="about.html#mission">Миссия</a>
+											<a href="about.html#team">Команда</a>
+											<a href="about.html#licenses">Лицензии</a>
+											<a href="about.html">Вся информация</a>
+										</div>
+									</div>
+								</div>
+							</li>
+							<li class="header__nav-item" data-dropdown-trigger="uslugi">
+								<a href="uslugiouter.html" class="header__nav-link">Услуги</a>
+								<div class="header__nav-icon">
+									<svg width="12" height="7" viewBox="0 0 12 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M10.75 5.75L5.75 0.75L0.75 5.75" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+									</svg>
+								</div>
+								<div class="header__dropdown">
+									<div class="header__dropdown-panel" data-dropdown-panel="uslugi">
+										<div class="header__dropdown-inner">
+											<div class="header__dropdown-left">
+												<div class="header__dropdown-cat header__dropdown-cat--active" data-dropdown-cat="alkogolizm">
+													<a href="uslugiouter.html">Алкоголизм</a>
+													<span class="header__dropdown-cat-arrow">
+														<svg width="12" height="12" viewBox="0 0 8 12" fill="none"><path d="M1 1L6 6L1 11" stroke="currentColor" stroke-width="2" /></svg>
+													</span>
+												</div>
+												<div class="header__dropdown-cat" data-dropdown-cat="kodirovanie">
+													<a href="uslugiouter.html">Кодирование</a>
+													<span class="header__dropdown-cat-arrow">
+														<svg width="12" height="12" viewBox="0 0 8 12" fill="none"><path d="M1 1L6 6L1 11" stroke="currentColor" stroke-width="2" /></svg>
+													</span>
+												</div>
+												<div class="header__dropdown-cat" data-dropdown-cat="narkomaniya">
+													<a href="uslugiouter.html">Наркомания</a>
+													<span class="header__dropdown-cat-arrow">
+														<svg width="12" height="12" viewBox="0 0 8 12" fill="none"><path d="M1 1L6 6L1 11" stroke="currentColor" stroke-width="2" /></svg>
+													</span>
+												</div>
+												<div class="header__dropdown-cat" data-dropdown-cat="nadomu">
+													<a href="uslugiouter.html">На дому</a>
+													<span class="header__dropdown-cat-arrow">
+														<svg width="12" height="12" viewBox="0 0 8 12" fill="none"><path d="M1 1L6 6L1 11" stroke="currentColor" stroke-width="2" /></svg>
+													</span>
+												</div>
+											</div>
+											<div class="header__dropdown-right">
+												<div class="header__dropdown-services" data-dropdown-services="alkogolizm">
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Вывод из запоя</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Длинный текст в две строки</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Вывод из запоя</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Вывод из запоя</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Вывод из запоя</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Вывод из запоя</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Вывод из запоя</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Длинный текст в две строки</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Вывод из запоя</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Вывод из запоя</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Вывод из запоя</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Вывод из запоя</span></a
+													>
+												</div>
+												<div class="header__dropdown-services" data-dropdown-services="kodirovanie">
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 8 000 ₽</span><span class="header__dropdown-card-name">Медикаментозное кодирование</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 10 000 ₽</span><span class="header__dropdown-card-name">Гипноз</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 7 000 ₽</span><span class="header__dropdown-card-name">Эспераль</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 9 000 ₽</span><span class="header__dropdown-card-name">Двойной блок</span></a
+													>
+												</div>
+												<div class="header__dropdown-services" data-dropdown-services="narkomaniya">
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 12 000 ₽</span><span class="header__dropdown-card-name">Детоксикация</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 15 000 ₽</span><span class="header__dropdown-card-name">Снятие ломки</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 18 000 ₽</span><span class="header__dropdown-card-name">УБОД</span></a
+													>
+												</div>
+												<div class="header__dropdown-services" data-dropdown-services="nadomu">
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 6 000 ₽</span><span class="header__dropdown-card-name">Вызов врача на дом</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 8 000 ₽</span><span class="header__dropdown-card-name">Капельница на дому</span></a
+													>
+													<a href="uslugiinner.html" class="header__dropdown-card"
+														><span class="header__dropdown-card-price">от 7 000 ₽</span><span class="header__dropdown-card-name">Консультация на дому</span></a
+													>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</li>
+							<li class="header__nav-item"><a href="prices.html" class="header__nav-link">Цены</a></li>
+							<li class="header__nav-item"><a href="vrachiouter.html" class="header__nav-link">Врачи</a></li>
+							<li class="header__nav-item"><a href="rev.html" class="header__nav-link">Отзывы</a></li>
+							<li class="header__nav-item"><a href="faq.html" class="header__nav-link">Вопросы</a></li>
+						</nav>
+						<a href="tel:+74951234567" class="header__phone-desktop">
+							<img src="./assets/images/phone.svg" alt="Телефон" />
+							+7 (495) 123-45-67
+						</a>
+						<div class="header-mobile">
+							<button class="header__button-mob btn popup-btn" data-path="popup-change">Бесплатная консультация</button>
+							<div class="header__phone-mobile">
+								<p>Связаться с нами прям сейчас:</p>
+								<a href="tel:+74951234567">+7 (495) 123-45-67</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<main>
+			<section class="page-top">
+				<div class="container">
+					<ul class="breadcrumbs">
+						<li><a href="/">Главная</a></li>
+						<li>Фотогалерея</li>
+					</ul>
+					<h1 class="title-h2">Наша работа — в деталях</h1>
+				</div>
+			</section>
+
+			<section class="uslugi-layout section-offset filter">
+				<div class="container">
+					<div class="section-grid">
+						<aside class="filter-sidebar">
+							<p class="filter-sidebar__title">Категории</p>
+							<div class="filter-sidebar__btns">
+								<button class="filter-sidebar__btn filter-btn active" data-id="all">Все фото</button>
+								<button class="filter-sidebar__btn filter-btn" data-id="cat1">Оборудование</button>
+								<button class="filter-sidebar__btn filter-btn" data-id="cat2">Процедуры</button>
+								<button class="filter-sidebar__btn filter-btn" data-id="cat3">Препараты</button>
+							</div>
+						</aside>
+
+						<div class="uslugi-main">
+							<div class="photo-grid">
+								<div class="photo-card filter-card" data-id="cat1">
+									<a href="./assets/images/gallery/photoexample.jpg" data-fancybox="gallery">
+										<picture class="photo-card__img-wrap">
+											<!-- <source srcset='./assets/images/gallery/photoexample.webp' type='image/webp'> -->
+											<img src="./assets/images/gallery/photoexample.jpg" decoding="async" loading="lazy" alt="Современное оборудование" class="photo-card__img" />
+										</picture>
+									</a>
+									<div class="photo-card__body">
+										<p class="photo-card__title">Современное оборудование</p>
+										<p class="photo-card__desc">Портативные ЭКГ, пульсоксиметры, анализаторы для точной диагностики на дому.</p>
+									</div>
+								</div>
+
+								<div class="photo-card filter-card" data-id="cat1">
+									<a href="./assets/images/gallery/photoexample.jpg" data-fancybox="gallery">
+										<picture class="photo-card__img-wrap">
+											<!-- <source srcset='./assets/images/gallery/photoexample.webp' type='image/webp'> -->
+											<img src="./assets/images/gallery/photoexample.jpg" decoding="async" loading="lazy" alt="Современное оборудование" class="photo-card__img" />
+										</picture>
+									</a>
+									<div class="photo-card__body">
+										<p class="photo-card__title">Детоксикация</p>
+										<p class="photo-card__desc">Инфузионная терапия с подбором состава под состояние пациента. Стерильные условия.</p>
+									</div>
+								</div>
+
+								<div class="photo-card filter-card" data-id="cat2">
+									<a href="./assets/images/gallery/photoexample.jpg" data-fancybox="gallery">
+										<picture class="photo-card__img-wrap">
+											<!-- <source srcset='./assets/images/gallery/photoexample.webp' type='image/webp'> -->
+											<img src="./assets/images/gallery/photoexample.jpg" decoding="async" loading="lazy" alt="Современное оборудование" class="photo-card__img" />
+										</picture>
+									</a>
+									<div class="photo-card__body">
+										<p class="photo-card__title">Комфорт и анонимность</p>
+										<p class="photo-card__desc">Работа в привычной обстановке пациента. Без стресса и лишних глаз.</p>
+									</div>
+								</div>
+
+								<div class="photo-card filter-card" data-id="cat1">
+									<a href="./assets/images/gallery/photoexample.jpg" data-fancybox="gallery">
+										<picture class="photo-card__img-wrap">
+											<!-- <source srcset='./assets/images/gallery/photoexample.webp' type='image/webp'> -->
+											<img src="./assets/images/gallery/photoexample.jpg" decoding="async" loading="lazy" alt="Современное оборудование" class="photo-card__img" />
+										</picture>
+									</a>
+									<div class="photo-card__body">
+										<p class="photo-card__title">Безопасные лекарства</p>
+										<p class="photo-card__desc">Только препараты, одобренные Минздравом РФ. Срок годности и качество проверены.</p>
+									</div>
+								</div>
+
+								<div class="photo-card filter-card" data-id="cat2">
+									<a href="./assets/images/gallery/photoexample.jpg" data-fancybox="gallery">
+										<picture class="photo-card__img-wrap">
+											<!-- <source srcset='./assets/images/gallery/photoexample.webp' type='image/webp'> -->
+											<img src="./assets/images/gallery/photoexample.jpg" decoding="async" loading="lazy" alt="Современное оборудование" class="photo-card__img" />
+										</picture>
+									</a>
+									<div class="photo-card__body">
+										<p class="photo-card__title">Полная укомплектованность</p>
+										<p class="photo-card__desc">Врач всегда привозит всё необходимое: от одноразовых систем до реанимационных средств.</p>
+									</div>
+								</div>
+
+								<div class="photo-card filter-card" data-id="cat3">
+									<a href="./assets/images/gallery/photoexample.jpg" data-fancybox="gallery">
+										<picture class="photo-card__img-wrap">
+											<!-- <source srcset='./assets/images/gallery/photoexample.webp' type='image/webp'> -->
+											<img src="./assets/images/gallery/photoexample.jpg" decoding="async" loading="lazy" alt="Современное оборудование" class="photo-card__img" />
+										</picture>
+									</a>
+									<div class="photo-card__body">
+										<p class="photo-card__title">Контроль параметров</p>
+										<p class="photo-card__desc">Непрерывный контроль ЧСС, давления, сатурации до стабилизации состояния.</p>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="equipment-block section-offset">
+				<div class="container">
+					<div class="equipment-block__head">
+						<p class="equipment-block__category">{&nbsp;Преимущества&nbsp;}</p>
+						<div class="equipment-block__right">
+							<h2 class="equipment-block__title title-h2">Профессиональное оборудование и препараты</h2>
+							<p class="equipment-block__subtitle">Наша эффективность — результат использования проверенных технологий и лекарств. Ниже — ключевые компоненты нашей работы.</p>
+						</div>
+					</div>
+
+					<div class="equipment-cards swiper">
+						<div class="swiper-wrapper">
+							<div class="equipment-card swiper-slide">
+								<img src="./assets/images/syringe.svg" alt="Иконка" class="equipment-card__icon" />
+								<p class="equipment-card__title">Запой 3 дня. Стыдно звонить</p>
+								<p class="equipment-card__text">Оставляете заявку на сайте или звоните по телефону. Консультант уточняет детали.</p>
+							</div>
+
+							<div class="equipment-card swiper-slide">
+								<img src="./assets/images/doubleheart.svg" alt="Иконка" class="equipment-card__icon" />
+								<p class="equipment-card__title">Родители в панике: сын не приходит в себя</p>
+								<p class="equipment-card__text">Врач приедет, стабилизирует состояние и даст чёткие рекомендации.</p>
+							</div>
+
+							<div class="equipment-card swiper-slide">
+								<img src="./assets/images/pills.svg" alt="Иконка" class="equipment-card__icon" />
+								<p class="equipment-card__title">После «ночной тусовки» — рвота, тремор, страх смерти</p>
+								<p class="equipment-card__text">Это не «похмелье», это интоксикация. Мы справимся — дома, без больницы.</p>
+							</div>
+
+							<div class="equipment-card swiper-slide">
+								<img src="./assets/images/shields.svg" alt="Иконка" class="equipment-card__icon" />
+								<p class="equipment-card__title">Утром совещание, а вы не в состоянии встать</p>
+								<p class="equipment-card__text">Мы вернём вас к жизни до начала рабочего дня. Анонимно.</p>
+							</div>
+						</div>
+					</div>
+
+					<div class="slider__mobile">
+						<div class="swiper-pagination equipment__pagination swiper-pagination-fraction swiper-pagination-horizontal pagination">
+							{ <span class="swiper-pagination-current">1</span> / <span class="swiper-pagination-total">4</span> }
+						</div>
+
+						<button class="swiper-button-next equipment__arrow-next arrow-next" type="button">
+							<picture class="next-button__icon">
+								<source media="(max-width: 767px)" srcset="./assets/images/arrow-long.svg" />
+								<img src="./assets/images/arrow.svg" alt="Вперед" class="next_arrow" />
+							</picture>
+						</button>
+					</div>
+				</div>
+			</section>
+
+			<!-- Блок быстрого вызова врача -->
+			<section class="quick-call">
+				<div class="container">
+					<div class="quick-call__content">
+						<div class="quick-call__text">
+							<p class="quick-call__title title-h2">Быстрый вызов врача</p>
+							<p class="quick-call__description">Круглосуточная служба вызова нарколога на дом в Москве. Анонимно, профессионально, быстро.</p>
+						</div>
+						<form class="quick-call__form">
+							<div class="quick-call__form-row">
+								<div class="quick-call__input-wrapper">
+									<input type="text" class="quick-call__input" placeholder="Имя" />
+									<input type="tel" class="quick-call__input" placeholder="Номер телефона" />
+								</div>
+								<textarea class="quick-call__textarea" placeholder="Опишите ситуацию"></textarea>
+							</div>
+							<div class="quick-call__form-row">
+								<button type="submit" class="quick-call__button">
+									<img src="./assets/images/alarm-purple.svg" alt="Вызов" class="quick-call__button-icon" />
+									<span class="quick-call__button-text">Вызвать врача</span>
+									<span class="quick-call__button-text-desktop">Вызвать врача сейчас</span>
+								</button>
+								<div class="quick-call__checkbox politic">
+									<input type="checkbox" checked required />
+									<label>Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности и пользовательским соглашением</label>
+								</div>
+							</div>
+						</form>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer class="footer">
+			<div class="container">
+				<div class="footer__inner">
+					<div class="footer__top">
+						<a href="/" class="footer__logo">
+							<img src="./assets/images/whitetruck.svg" alt="Логотип" />
+							<span class="footer__logo-text">Выездная наркология</span>
+						</a>
+
+						<div class="footer__search">
+							<input type="text" placeholder="Поиск" />
+							<button type="submit">
+								<img src="./assets/images/search.svg" style="filter: brightness(0) invert(1)" alt="Поиск" />
+							</button>
+						</div>
+					</div>
+
+					<div class="footer__info">
+						<div class="footer__column">
+							<div class="footer__section">
+								<p class="footer__section-text">Круглосуточная служба вызова нарколога на дом в Москве. Профессиональная помощь при алкогольной и наркотической зависимости.</p>
+							</div>
+						</div>
+						<div class="footer__column">
+							<div class="footer__section">
+								<p class="footer__section-title">Услуги</p>
+								<ul class="footer__section-list">
+									<li><a href="#">Вывод из запоя</a></li>
+									<li><a href="#">Кодирование от алкоголизма</a></li>
+									<li><a href="#">Детоксикация</a></li>
+									<li><a href="#">Психологическая помощь</a></li>
+								</ul>
+							</div>
+						</div>
+						<div class="footer__column">
+							<div class="footer__section">
+								<p class="footer__section-title">Пациентам</p>
+								<ul class="footer__section-list">
+									<li><a href="#">Цены</a></li>
+									<li><a href="#">Наши врачи</a></li>
+									<li><a href="#">Отзывы</a></li>
+									<li><a href="#">Частые вопросы</a></li>
+									<li><a href="#">Лицензии и документы</a></li>
+								</ul>
+							</div>
+						</div>
+						<div class="footer__column">
+							<div class="footer__section">
+								<p class="footer__section-title">Контакты</p>
+								<ul class="footer__contacts-list">
+									<li>
+										<img src="./assets/images/phone.svg" alt="Телефон" />
+										<a href="tel:+74951234567" class="footer__contacts-phone">+7 (495) 123-45-67</a>
+									</li>
+									<li>
+										<img src="./assets/images/calendar.svg" alt="Режим работы" />
+										<span>Круглосуточно 24/7</span>
+									</li>
+									<li>
+										<img src="./assets/images/location.svg" alt="Адрес" />
+										<span>Москва, ул. Тверская, 15</span>
+									</li>
+									<li>
+										<img src="./assets/images/email.svg" alt="Email" />
+										<a href="mailto:info@vyezd-narkolog.ru">info@vyezd-narkolog.ru</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="footer__copyright">
+					<p>© 2025 Выездная Наркология. Все права защищены. Лицензия № ЛО-77-01-012345</p>
+					<div class="footer__copyright-links">
+						<a href="#">Политика конфиденциальности</a>
+						<span>|</span>
+						<a href="#">Пользовательское соглашение</a>
+						<span>|</span>
+						<a href="#">Карта сайта</a>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<div class="popup" data-target="popup-change">
+			<div class="popup__body">
+				<div class="popup__content">
+					<form class="form">
+						<picture class="close-popup">
+							<source srcset="./assets/images/icons/cross-white.svg" type="image/svg+xml" />
+							<img src="./assets/images/icons/cross-white.svg" alt="close_popup" />
+						</picture>
+
+						<p class="hero-quick-call__title original-title">Быстрый вызов врача</p>
+						<input name="catalogue" type="hidden" value="" />
+						<input name="BitrixID" type="hidden" value="" />
+						<input name="city" type="hidden" value="" />
+						<input name="type" type="hidden" value="request" />
+						<input name="cc" type="hidden" value="2" />
+						<input name="sub" type="hidden" value="8" />
+						<input name="mes" type="hidden" value="22" />
+						<input name="urlMessage" type="hidden" value="" />
+						<input name="title_url_message" type="hidden" value="" />
+
+						<input name="params[name][]" type="text" class="hero-quick-call__input hero-quick-call__input--name" placeholder="Ваше имя" required />
+						<input name="params[phone][]" type="tel" class="hero-quick-call__input hero-quick-call__field--phone" placeholder="Ваш номер телефона" required />
+						<textarea class="hero-quick-call__input hero-quick-call__field--situation" rows="3" placeholder="Опишите ситуацию"></textarea>
+						<button type="submit" class="hero-quick-call__button">
+							<img src="./assets/images/alarm.svg" alt="мигалка" />
+							Вызвать врача
+						</button>
+						<div class="hero-quick-call__checkbox">
+							<input type="checkbox" required checked />
+							<label for=""
+								>Нажимая кнопку, вы соглашаетесь с <a href="#" rel="nofollow">политикой конфиденциальности</a> и <a href="#" rel="nofollow">пользовательским соглашением</a></label
+							>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+
+		<div class="popup" data-target="popup-call">
+			<div class="popup__body">
+				<div class="popup__content">
+					<form class="form">
+						<picture class="close-popup">
+							<source srcset="./assets/images/icons/cross-white.svg" type="image/svg+xml" />
+							<img src="./assets/images/icons/cross-white.svg" alt="close_popup" />
+						</picture>
+
+						<p class="hero-quick-call__title">Быстрый вызов врача</p>
+						<input name="catalogue" type="hidden" value="" />
+						<input name="BitrixID" type="hidden" value="" />
+						<input name="city" type="hidden" value="" />
+						<input name="type" type="hidden" value="request" />
+						<input name="cc" type="hidden" value="2" />
+						<input name="sub" type="hidden" value="8" />
+						<input name="mes" type="hidden" value="22" />
+						<input name="urlMessage" type="hidden" value="" />
+						<input name="title_url_message" type="hidden" value="" />
+
+						<input name="params[name][]" type="text" class="hero-quick-call__input hero-quick-call__input--name" placeholder="Ваше имя" required />
+						<input name="params[phone][]" type="tel" class="hero-quick-call__input hero-quick-call__field--phone" placeholder="Ваш номер телефона" required />
+						<textarea class="hero-quick-call__input hero-quick-call__field--situation" rows="3" placeholder="Опишите ситуацию"></textarea>
+						<button type="submit" class="hero-quick-call__button">
+							<img src="./assets/images/alarm.svg" alt="мигалка" />
+							Вызвать врача
+						</button>
+						<div class="hero-quick-call__checkbox">
+							<input type="checkbox" required checked />
+							<label for=""
+								>Нажимая кнопку, вы соглашаетесь с <a href="#" rel="nofollow">политикой конфиденциальности</a> и <a href="#" rel="nofollow">пользовательским соглашением</a></label
+							>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+
+		<div class="popup" data-modal-ok="result_wrapper" data-modal-err="result_wrapper" data-modal-open="open active">
+			<div class="popup__body">
+				<div class="popup__content">
+					<picture class="close-popup">
+						<source srcset="./assets/images/icons/cross-white.svg" type="image/svg+xml" />
+						<img src="./assets/images/icons/cross-white.svg" alt="close_popup" />
+					</picture>
+					<div class="result_wrapper">
+						<h3>Ваша заявка принята</h3>
+						<p>Спасибо за заявку</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</body>
+</html>
